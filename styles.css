@@ -1,0 +1,19 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+body {
+}
+.bgimage {
+	background-image: url("assets/bg1.png");
+	background-size: cover;
+	background-position: center 10%;
+	background-repeat: no-repeat;
+	height: 100vh;
+}
+header {
+	display: flex;
+}
+.main2 {
+	height: 100vh;
+}
